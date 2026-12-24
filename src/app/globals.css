@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk";
+
+/* Every color in the panel comes from here. Change these to rebrand it. */
+:root {
+  color-scheme: light;
+  --canvas: #e9eef0;
+  --surface: #fbfcfc;
+  --sunken: #dfe6e9;
+  --past: #bccad0;
+  --line: #cbd5da;
+  --ink: #14252d;
+  --muted: #50646e;
+  --brand: #0a6570;
+  --brand-strong: #074b54;
+  --on-brand: #ffffff;
+  --brand-soft: #d3e7e8;
+  --good: #1c6b3c;
+  --good-soft: #d6ecdd;
+  --warn: #7d4e00;
+  --warn-soft: #fbe6bd;
+  --bad: #a52a20;
+  --bad-soft: #f8dcd8;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0f1c22;
+  --surface: #17272f;
+  --sunken: #20343d;
+  --past: #45606c;
+  --line: #2f4650;
+  --ink: #e6eef0;
+  --muted: #9fb3bb;
+  --brand: #5cc3cc;
+  --brand-strong: #86d8df;
+  --on-brand: #08242a;
+  --brand-soft: #1c444b;
+  --good: #83d3a0;
+  --good-soft: #1b4029;
+  --warn: #f1c266;
+  --warn-soft: #463611;
+  --bad: #f5a097;
+  --bad-soft: #502521;
+}
+
+@theme inline {
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-past: var(--past);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-on-brand: var(--on-brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+}
+
+@layer base {
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+}
