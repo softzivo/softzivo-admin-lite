@@ -2,6 +2,10 @@
 
 An admin panel for Next.js 16 and Tailwind CSS 4: 15 pages, light and dark themes, charts without a chart library and no UI library. The sample company sells bicycle parts.
 
+**[Live demo](https://demo.softzivo.com/admin-lite/)** · [Product page](https://softzivo.com/products/admin-lite)
+
+[![The overview of the panel, with sales, orders and a chart](.github/screenshot.png)](https://demo.softzivo.com/admin-lite/)
+
 | Page | What it shows |
 | --- | --- |
 | `/` | Sales, orders and late orders for 7 days, 30 days or 12 months, categories, low stock, best customers, activity |
@@ -41,6 +45,10 @@ Open http://localhost:3000.
 ## Before you go live
 
 This is the front end only. The account forms accept anything and the pages are not protected. Add real authentication on your server first.
+
+## Other versions
+
+The same design is available for [Vue](https://github.com/softzivo/softzivo-admin-lite-vue), [Angular](https://github.com/softzivo/softzivo-admin-lite-angular) and [Bootstrap](https://github.com/softzivo/softzivo-admin-lite-bootstrap).
 
 ## License
 
