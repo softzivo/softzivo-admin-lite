@@ -1,9 +1,11 @@
 {
   "name": "softzivo-admin-lite",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "license": "MIT",
-  "engines": { "node": ">=20.9" },
+  "engines": {
+    "node": ">=20.9"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -13,6 +15,7 @@
   },
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.2.0",
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "react": "19.2.8",
     "react-dom": "19.2.8"

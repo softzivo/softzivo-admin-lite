@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { Moon, Sun } from "lucide-react";
 import { applyTheme, readTheme, subscribeTheme, type ThemeChoice as Choice } from "@/lib/theme";
 
 const choices: { value: Choice; label: string }[] = [
@@ -31,5 +32,20 @@ export function ThemeChoice() {
         </label>
       ))}
     </div>
+  );
+}
+
+/** Switches between light and dark. "Match device" is on the settings page. */
+export function ThemeButton({ className }: { className?: string }) {
+  return (
+    <button
+      type="button"
+      aria-label="Switch between light and dark"
+      onClick={() => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark")}
+      className={className}
+    >
+      <Moon aria-hidden="true" className="h-5 w-5 in-data-[theme=dark]:hidden" />
+      <Sun aria-hidden="true" className="hidden h-5 w-5 in-data-[theme=dark]:block" />
+    </button>
   );
 }

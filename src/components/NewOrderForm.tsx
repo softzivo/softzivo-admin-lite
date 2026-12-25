@@ -39,7 +39,7 @@ export function NewOrderForm() {
   }
 
   return (
-    <form noValidate onSubmit={handleSubmit} className="max-w-2xl rounded-xl bg-surface p-5 sm:p-7">
+    <form noValidate onSubmit={handleSubmit} className="max-w-2xl rounded-2xl bg-surface p-5 sm:p-7">
       <div role="status">
         {created && (
           <p className="mb-6 rounded-md bg-good-soft px-4 py-3 font-semibold text-good">Order created for {created}.</p>

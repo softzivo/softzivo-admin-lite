@@ -9,7 +9,7 @@ export default function SettingsPage() {
   return (
     <>
       <PageTitle title="Settings" />
-      <div className="max-w-2xl rounded-xl bg-surface p-5 sm:p-7">
+      <div className="max-w-2xl rounded-2xl bg-surface p-5 sm:p-7">
         <section aria-labelledby="look" className="mb-10">
           <h2 id="look" className="mb-4 text-lg font-semibold">
             Theme

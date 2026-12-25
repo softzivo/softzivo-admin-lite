@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
-import { Button, Status } from "@/components/ui";
+import { Avatar, Button, Status } from "@/components/ui";
 import { formatDate, formatMoney, type Order, type OrderStatus } from "@/lib/data";
 
 type SortKey = "id" | "customer" | "placed" | "total";
@@ -43,7 +44,7 @@ export function OrdersTable({ orders }: { orders: Order[] }) {
   }
 
   return (
-    <div className="rounded-xl bg-surface">
+    <div className="rounded-2xl bg-surface">
       <div className="flex flex-wrap items-center gap-3 p-4">
         <input
           type="search"
@@ -118,11 +119,18 @@ export function OrdersTable({ orders }: { orders: Order[] }) {
               {rows.map((o) => (
                 <tr key={o.id} className="hover:bg-canvas">
                   <th scope="row" className="px-4 py-3 font-semibold tabular-nums">
-                    {o.id}
+                    <Link href={`/orders/${o.id}`} className="text-brand underline-offset-4 hover:underline">
+                      {o.id}
+                    </Link>
                   </th>
                   <td className="px-4 py-3">
-                    {o.customer}
-                    <span className="block text-sm text-muted">{o.city}</span>
+                    <span className="flex items-center gap-3 leading-tight font-semibold">
+                      <Avatar name={o.customer} />
+                      <span>
+                        {o.customer}
+                        <span className="block text-sm font-normal text-muted">{o.city}</span>
+                      </span>
+                    </span>
                   </td>
                   <td className="px-4 py-3 whitespace-nowrap">{formatDate(o.placed)}</td>
                   <td className="px-4 py-3 pr-9 text-right tabular-nums">{formatMoney(o.total)}</td>

@@ -1,14 +1,24 @@
 # Softzivo Admin Lite
 
-A small admin panel for Next.js 16 and Tailwind CSS 4. Five pages, light and dark themes, no UI library.
+An admin panel for Next.js 16 and Tailwind CSS 4: 15 pages, light and dark themes, charts without a chart library and no UI library. The sample company sells bicycle parts.
 
 | Page | What it shows |
 | --- | --- |
-| `/` | Weekly sales chart, low stock, urgent orders |
+| `/` | Sales, orders and late orders for 7 days, 30 days or 12 months, categories, low stock, best customers, activity |
 | `/orders` | Table with search, status filter, sorting and paging |
+| `/orders/…` | One order with its lines, progress and customer |
 | `/orders/new` | Form with error messages next to each field |
+| `/products` | Parts as cards or as a list, with search and categories |
+| `/customers` | Who buys what, and since when |
+| `/invoices` | Totals by status and a table |
+| `/invoices/…` | One invoice, ready to print or save as PDF |
+| `/deliveries` | Month calendar and the next vans |
+| `/reports` | A year of sales, orders and countries |
+| `/components` | Buttons, labels, fields, messages, dialog, notice, tabs |
 | `/settings` | Theme, profile and email alerts |
-| `/login` | Sign-in page |
+| `/login`, `/register`, `/forgot-password` | Account pages |
+
+Press Ctrl K (or ⌘ K) on any page to search orders, parts and customers.
 
 ## Run it
 
@@ -25,14 +35,15 @@ Open http://localhost:3000.
 
 - **Colors:** `src/app/globals.css`. Light and dark each have one list of variables.
 - **Name and menu:** `src/components/Shell.tsx` and `src/app/layout.tsx`.
-- **Data:** `src/lib/data.ts` holds sample data. Replace it with calls to your API.
+- **Data:** `src/lib/data.ts` holds all sample data. Replace it with calls to your API.
+- **Pictures of parts:** `src/components/PartArt.tsx`. Use photos instead if you have them.
 
 ## Before you go live
 
-This is the front end only. The sign-in form accepts anything and the pages are not protected. Add real authentication on your server first.
+This is the front end only. The account forms accept anything and the pages are not protected. Add real authentication on your server first.
 
 ## License
 
-MIT, see `LICENSE`. The Hanken Grotesk font comes from npm under the SIL Open Font License.
+MIT, see `LICENSE`. From npm: the Hanken Grotesk font (SIL Open Font License) and Lucide icons (ISC).
 
 Made by [Softzivo](https://softzivo.com).
